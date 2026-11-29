@@ -1737,5 +1737,31 @@
    "deep-fried sticks",
    "fast food side"
   ]
+ },
+ "2026-12-06": {
+  "word": "beer",
+  "category": "Drinks",
+  "promptVersion": "152535d5",
+  "model": "gemini-3.5-flash-lite",
+  "round1": [
+   "Poured with a bubbly white head",
+   "Sold in packs of six bottles",
+   "Bitter taste on the tongue",
+   "Often served with salted pretzels",
+   "Coasters required on the wooden table"
+  ],
+  "round2": [
+   "Cardboard six pack rings",
+   "Sweaty glass exterior",
+   "Skunky smell outside",
+   "Recycled glass bins",
+   "Gold liquid shimmer"
+  ],
+  "banned": [
+   "alcohol",
+   "foam",
+   "pub",
+   "bar"
+  ]
  }
 }
