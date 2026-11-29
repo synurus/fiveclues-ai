@@ -250,6 +250,32 @@
      "crunchy",
      "core"
     ]
+   },
+   {
+    "id": "402bebdf",
+    "promptVersion": "152535d5",
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-11-29T18:58:29.168Z",
+    "round1": [
+     "Often packed in school lunches",
+     "Smooth skin you can eat",
+     "Comes in several green varieties",
+     "Grows in large orchard rows",
+     "Sweet juice inside every bite"
+    ],
+    "round2": [
+     "Stays good in cold cellars all winter.",
+     "Roasted with cinnamon for autumn desserts.",
+     "Tossed into autumn green leafy bowls.",
+     "Pressed into sweet autumn cider.",
+     "Often candied on wooden sticks."
+    ],
+    "banned": [
+     "red color",
+     "crunchy texture",
+     "tree growing",
+     "pie making"
+    ]
    }
   ],
   "apron": [
@@ -668,6 +694,32 @@
      "long",
      "curved",
      "peel"
+    ]
+   },
+   {
+    "id": "198c86fd",
+    "promptVersion": "152535d5",
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-11-29T18:58:29.168Z",
+    "round1": [
+     "Soft texture when fully ripe",
+     "Grows in large hanging bunches",
+     "Easy to snap in half",
+     "Common smoothie ingredient choice",
+     "Sweet flavor profile overall"
+    ],
+    "round2": [
+     "Smashed into moist breakfast loaves.",
+     "Frozen and blended into thick dairy substitutes.",
+     "Sliced over morning cereal bowls.",
+     "Turned brown in warm kitchen air.",
+     "Spotted skin means ready to eat."
+    ],
+    "banned": [
+     "yellow peel",
+     "curved shape",
+     "monkey food",
+     "tropical origin"
     ]
    }
   ],
@@ -1934,6 +1986,31 @@
      "rabbits eat them",
      "pointed end"
     ]
+   },
+   {
+    "id": "c8eeae24",
+    "promptVersion": "152535d5",
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-11-29T18:58:55.645Z",
+    "round1": [
+     "grows underground",
+     "crunchy raw snack",
+     "long pointy shape",
+     "added to soup",
+     "leafy green top"
+    ],
+    "round2": [
+     "tapered tip at the bottom",
+     "pulled up by green stems",
+     "grated into slaw salads",
+     "roasted with holiday meats",
+     "snapped in half easily"
+    ],
+    "banned": [
+     "orange color",
+     "bugs bunny favorite",
+     "snowmen noses"
+    ]
    }
   ],
   "castle": [
@@ -2318,6 +2395,32 @@
      "cocoa",
      "bar",
      "cacao"
+    ]
+   },
+   {
+    "id": "f1e927de",
+    "promptVersion": "152535d5",
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-11-29T18:58:03.539Z",
+    "round1": [
+     "Melts smoothly right on your tongue.",
+     "Often given on Valentine's Day.",
+     "Leaves dark smudges on your fingers.",
+     "Wrapped in shiny foil and paper.",
+     "Broke off into little square pieces."
+    ],
+    "round2": [
+     "Hard block snaps cleanly in half.",
+     "Softens slowly inside a warm pocket.",
+     "Rich aroma fills the kitchen baking aisle.",
+     "Molded into fun holiday shapes like bunnies.",
+     "Blended smoothly with milk for rich drinks."
+    ],
+    "banned": [
+     "cocoa",
+     "cacao",
+     "bar",
+     "sweet"
     ]
    }
   ],
@@ -2733,6 +2836,32 @@
      "baking",
      "dough",
      "oven"
+    ]
+   },
+   {
+    "id": "063dcbbc",
+    "promptVersion": "152535d5",
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-11-29T18:58:03.539Z",
+    "round1": [
+     "Dunked right into a cold glass.",
+     "Leaves crumbs scattered on the table.",
+     "Smells amazing when freshly baked.",
+     "Stored safely inside a ceramic jar.",
+     "Pulls apart with a soft snap."
+    ],
+    "round2": [
+     "Flat rounds with slightly crispy edges.",
+     "Warm centers stay soft and slightly chewy.",
+     "Spotted with dark sweet morsels throughout.",
+     "Cut out with metal shapes before baking.",
+     "Dusty flour covers the rolling pin surface."
+    ],
+    "banned": [
+     "bake",
+     "oven",
+     "milk",
+     "chocolate chip"
     ]
    }
   ],
@@ -5440,6 +5569,32 @@
      "scoop",
      "cone"
     ]
+   },
+   {
+    "id": "f8ee6e78",
+    "promptVersion": "152535d5",
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-11-29T18:58:03.539Z",
+    "round1": [
+     "Melts fast under the summer sun.",
+     "Served on a cone or in bowls.",
+     "Sticky drips running down your hand.",
+     "Loved by kids at birthday parties.",
+     "Stored deep in the cold appliance."
+    ],
+    "round2": [
+     "Softens into a puddle very quickly.",
+     "Loaded with sprinkles on the top layer.",
+     "Cold chill hits the roof of your mouth.",
+     "Blended with milk in a tall blender.",
+     "Sweet flavor tastes best with hot fudge."
+    ],
+    "banned": [
+     "cone",
+     "scoop",
+     "freezer",
+     "melt"
+    ]
    }
   ],
   "ice hockey": [
@@ -7457,6 +7612,30 @@
      "strong smell",
      "white or purple"
     ]
+   },
+   {
+    "id": "6c08bedb",
+    "promptVersion": "152535d5",
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-11-29T18:58:55.645Z",
+    "round1": [
+     "grows underground",
+     "papery outer skin",
+     "strong pungent smell",
+     "rings when sliced",
+     "base for soups"
+    ],
+    "round2": [
+     "layered sphere shape",
+     "dry flaky exterior",
+     "white translucent flesh",
+     "diced small for tacos",
+     "firm globe feel"
+    ],
+    "banned": [
+     "makes you cry",
+     "layers like an ogre"
+    ]
    }
   ],
   "orange": [
@@ -7703,6 +7882,32 @@
      "fluffy",
      "breakfast",
      "flat"
+    ]
+   },
+   {
+    "id": "1794e7cf",
+    "promptVersion": "152535d5",
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-11-29T18:59:21.072Z",
+    "round1": [
+     "Stacked in a tall pile.",
+     "Flat and round shape.",
+     "Soaks up melted yellow butter.",
+     "Flipped over with a spatula.",
+     "Soft and spongy texture."
+    ],
+    "round2": [
+     "Pools of sweet brown liquid running down.",
+     "Small dark spots on the golden surface.",
+     "Cut easily with the side of a fork.",
+     "Porous holes catching sweet drops.",
+     "Dripping sweet goodness off the edges."
+    ],
+    "banned": [
+     "syrup",
+     "batter",
+     "griddle",
+     "flapjack"
     ]
    }
   ],
@@ -8310,6 +8515,32 @@
      "crust",
      "triangle slices"
     ]
+   },
+   {
+    "id": "0b0538ff",
+    "promptVersion": "152535d5",
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-11-29T18:59:21.072Z",
+    "round1": [
+     "Cut into sharp triangles.",
+     "Served hot on cardboard.",
+     "Loaded with toppings.",
+     "Grab a slice with your hands.",
+     "Often ordered late at night."
+    ],
+    "round2": [
+     "Shiny pools of oil on top.",
+     "Leaves a grease spot on paper.",
+     "Spicy circles dotted across the surface.",
+     "Pulled apart while strings stretch.",
+     "Baked until edges turn dark brown."
+    ],
+    "banned": [
+     "cheese",
+     "pepperoni",
+     "crust",
+     "delivery"
+    ]
    }
   ],
   "plate": [
@@ -8533,6 +8764,32 @@
      "cinema",
      "butter"
     ]
+   },
+   {
+    "id": "0c52718d",
+    "promptVersion": "152535d5",
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-11-29T18:58:03.539Z",
+    "round1": [
+     "Loud popping sounds when made.",
+     "Disappears quickly during a movie.",
+     "Piled high in a big bowl.",
+     "Leaves tiny bits stuck in teeth.",
+     "Grab a handful right from the bag."
+    ],
+    "round2": [
+     "Fluffy white clusters with light brown spots.",
+     "Salted heavily right after popping finishes.",
+     "Light weight makes it fly everywhere easily.",
+     "Made inside a hot air popper machine.",
+     "Smells like toasted corn in the air."
+    ],
+    "banned": [
+     "movie theater",
+     "kernel",
+     "butter",
+     "popper"
+    ]
    }
   ],
   "popsicle": [
@@ -8643,6 +8900,31 @@
      "french fries",
      "brown skin",
      "eyes"
+    ]
+   },
+   {
+    "id": "8df608cf",
+    "promptVersion": "152535d5",
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-11-29T18:58:55.645Z",
+    "round1": [
+     "grows underground",
+     "earthy brown skin",
+     "baked in foil",
+     "starchy white inside",
+     "comes in sacks"
+    ],
+    "round2": [
+     "heavy dusty oval lumps",
+     "soft center when baked",
+     "mashed for holiday meals",
+     "cut into thick wedges",
+     "grows beneath dirt mounds"
+    ],
+    "banned": [
+     "mashed side dish",
+     "french fry source",
+     "eyes that sprout"
     ]
    }
   ],
@@ -9471,6 +9753,32 @@
      "lunch",
      "two slices",
      "filling"
+    ]
+   },
+   {
+    "id": "7ef4451b",
+    "promptVersion": "152535d5",
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-11-29T18:59:21.072Z",
+    "round1": [
+     "Sliced diagonally on the plate.",
+     "Meat and greens in the middle.",
+     "Held firmly by both hands.",
+     "Two outer layers holding stuff.",
+     "Quick meal between meetings."
+    ],
+    "round2": [
+     "Pressed flat in a heated metal press.",
+     "A single toothpick holding it upright.",
+     "Crisp crunch from a green leaf inside.",
+     "Spilled filling tumbling out the back.",
+     "Cut edges showing neat colored layers."
+    ],
+    "banned": [
+     "bread",
+     "blt",
+     "lunchbox",
+     "subs"
     ]
    }
   ],
@@ -10911,6 +11219,32 @@
      "green leaves",
      "triangular"
     ]
+   },
+   {
+    "id": "d6ebf12e",
+    "promptVersion": "152535d5",
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-11-29T18:58:29.168Z",
+    "round1": [
+     "Soft texture in each bite",
+     "Sweet smell when ripe",
+     "Bright red summer treat",
+     "Grows low to the dirt",
+     "Often dipped in melted chocolate"
+    ],
+    "round2": [
+     "Sliced thin for morning yogurt bowls.",
+     "Boiled down with sugar for morning toast.",
+     "Stained fingers after picking.",
+     "Arranged on top of baked pastry cream.",
+     "Found at roadside wooden stands."
+    ],
+    "banned": [
+     "tiny seeds outside",
+     "leafy green top",
+     "heart shape",
+     "shortcake topping"
+    ]
    }
   ],
   "stroller": [
@@ -11160,6 +11494,32 @@
      "seaweed",
      "soy sauce",
      "chopsticks"
+    ]
+   },
+   {
+    "id": "818d2fcd",
+    "promptVersion": "152535d5",
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-11-29T18:59:21.072Z",
+    "round1": [
+     "Dipped in dark salty liquid.",
+     "Picked up with wooden sticks.",
+     "Bite-sized pieces on a plate.",
+     "Wrapped in dark green paper.",
+     "Ordered in sets of several."
+    ],
+    "round2": [
+     "Tiny black seeds sprinkled over top.",
+     "Pressed tightly into neat cylinders.",
+     "Glazed with sweet sticky brown sauce.",
+     "A pale green dollop on the side.",
+     "Sliced into equal little rounds."
+    ],
+    "banned": [
+     "raw fish",
+     "rice",
+     "wasabi",
+     "roll"
     ]
    }
   ],
@@ -11823,6 +12183,29 @@
      "seeds inside",
      "ketchup",
      "juice"
+    ]
+   },
+   {
+    "id": "7e67ff22",
+    "promptVersion": "152535d5",
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-11-29T18:58:55.645Z",
+    "round1": [
+     "juicy red pulp",
+     "sliced on burgers",
+     "vine climbing plant",
+     "soft ripe feel",
+     "seeds inside jelly"
+    ],
+    "round2": [
+     "round red sphere",
+     "squishy when overripe",
+     "hollow core inside",
+     "skin peels off easily",
+     "grown on wooden stakes"
+    ],
+    "banned": [
+     "ketchup base"
     ]
    }
   ],
@@ -12680,6 +13063,32 @@
      "red inside",
      "black seeds",
      "large"
+    ]
+   },
+   {
+    "id": "10cc0ba5",
+    "promptVersion": "152535d5",
+    "model": "gemini-3.5-flash-lite",
+    "generatedAt": "2026-11-29T18:58:29.168Z",
+    "round1": [
+     "Sliced up for hot days",
+     "Lots of liquid inside",
+     "Thick outer protective shell",
+     "Shared at family picnics",
+     "Sweet pink flesh inside"
+    ],
+    "round2": [
+     "Sprinkled with a bit of salt.",
+     "Hollow sound when tapped on top.",
+     "Cubed for backyard barbecue bowls.",
+     "Juiced for refreshing summer drinks.",
+     "Rind left behind on the plate."
+    ],
+    "banned": [
+     "large size",
+     "striped rind",
+     "black seeds",
+     "heavy weight"
     ]
    }
   ],
