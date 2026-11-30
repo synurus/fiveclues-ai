@@ -1763,5 +1763,31 @@
    "pub",
    "bar"
   ]
+ },
+ "2026-12-07": {
+  "word": "mouse",
+  "category": "Animals",
+  "promptVersion": "152535d5",
+  "model": "gemini-3.5-flash-lite",
+  "round1": [
+   "Likes to hide in dark corners",
+   "Has very tiny paws",
+   "Searches for little bits of food",
+   "Fits through very narrow gaps",
+   "Often feared by people standing on chairs"
+  ],
+  "round2": [
+   "Wiggles a thin tail behind it",
+   "Has a pointed snout for sniffing",
+   "Keeps two big front teeth busy",
+   "Sports fuzzy ears on top",
+   "Wears a coat of soft gray fur"
+  ],
+  "banned": [
+   "cheese",
+   "cat",
+   "trap",
+   "computer"
+  ]
  }
 }
