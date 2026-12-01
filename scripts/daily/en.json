@@ -1789,5 +1789,31 @@
    "trap",
    "computer"
   ]
+ },
+ "2026-12-08": {
+  "word": "lily",
+  "category": "Plants & Flowers",
+  "promptVersion": "152535d5",
+  "model": "gemini-3.5-flash-lite",
+  "round1": [
+   "Grows from underground bulbs",
+   "Large trumpet-shaped blossoms open wide",
+   "Often featured in seasonal holiday displays",
+   "Produces prominent pollen-bearing anthers",
+   "Popular choice for elegant floral arrangements"
+  ],
+  "round2": [
+   "Long stems need strong support",
+   "Curved petals flare far back",
+   "Speckled spots dot the skin",
+   "Narrow leaves grow spaced out",
+   "Heavy heads droop downward"
+  ],
+  "banned": [
+   "large trumpet blooms",
+   "funeral flower",
+   "fragrant scent",
+   "stamen with pollen"
+  ]
  }
 }
