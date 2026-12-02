@@ -1815,5 +1815,29 @@
    "fragrant scent",
    "stamen with pollen"
   ]
+ },
+ "2026-12-09": {
+  "word": "oven",
+  "category": "Appliances & Electronics",
+  "promptVersion": "152535d5",
+  "model": "gemini-3.5-flash-lite",
+  "round1": [
+   "Pull the handle straight down.",
+   "Twist a knob to start.",
+   "Glows red in the dark.",
+   "Takes time to warm up.",
+   "Wipes clean with a sponge."
+  ],
+  "round2": [
+   "Sits beneath the kitchen counter.",
+   "Metal hinges on the door.",
+   "Faint hum from internal fans.",
+   "Warm air escapes the edges.",
+   "Digital clock display on top."
+  ],
+  "banned": [
+   "baking a cake",
+   "metal wire racks"
+  ]
  }
 }
