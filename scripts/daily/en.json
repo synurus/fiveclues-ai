@@ -1839,5 +1839,29 @@
    "baking a cake",
    "metal wire racks"
   ]
+ },
+ "2026-12-10": {
+  "word": "chicken",
+  "category": "Birds",
+  "promptVersion": "152535d5",
+  "model": "gemini-3.5-flash-lite",
+  "round1": [
+   "Spends daylight hours searching for seeds",
+   "Prefers running over taking flight",
+   "Gathers in small farmyard groups",
+   "Takes dust baths to stay clean",
+   "Sleeps safely up off the ground"
+  ],
+  "round2": [
+   "Pecks at grain in dirt",
+   "Has a fleshy red crest",
+   "Scratching ground with sharp claws",
+   "Loves sunbathing in warm dirt",
+   "Roosts up high at night"
+  ],
+  "banned": [
+   "cluck",
+   "eggs"
+  ]
  }
 }
