@@ -1863,5 +1863,31 @@
    "cluck",
    "eggs"
   ]
+ },
+ "2026-12-11": {
+  "word": "actor",
+  "category": "Occupations",
+  "promptVersion": "152535d5",
+  "model": "gemini-3.5-flash-lite",
+  "round1": [
+   "Waits for a cue",
+   "Pretends on command",
+   "Works late nights",
+   "Changes appearance often",
+   "Follows a director"
+  ],
+  "round2": [
+   "Waits around most days.",
+   "Studies human behavior closely.",
+   "Rejects many auditions.",
+   "Keeps a resume updated.",
+   "Works temporary side jobs."
+  ],
+  "banned": [
+   "script",
+   "movie",
+   "theater",
+   "lines"
+  ]
  }
 }
