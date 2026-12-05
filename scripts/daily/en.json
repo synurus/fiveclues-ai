@@ -1889,5 +1889,31 @@
    "theater",
    "lines"
   ]
+ },
+ "2026-12-12": {
+  "word": "bakery",
+  "category": "Places",
+  "promptVersion": "152535d5",
+  "model": "gemini-3.5-flash-lite",
+  "round1": [
+   "Warm air hits your face.",
+   "Early morning rushes.",
+   "White paper bags.",
+   "Sweet smells drifting outside.",
+   "Glass display cases."
+  ],
+  "round2": [
+   "Flour dusted on wooden tables.",
+   "Metal racks cooling down.",
+   "Tied string around boxes.",
+   "Small bells chiming at doors.",
+   "Chalkboard menus on walls."
+  ],
+  "banned": [
+   "bread",
+   "oven",
+   "pastry",
+   "flour"
+  ]
  }
 }
