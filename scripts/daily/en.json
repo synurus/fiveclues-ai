@@ -1915,5 +1915,30 @@
    "pastry",
    "flour"
   ]
+ },
+ "2026-12-13": {
+  "word": "New York",
+  "category": "Travel Destinations",
+  "promptVersion": "152535d5",
+  "model": "gemini-3.5-flash-lite",
+  "round1": [
+   "Big island with lots of bridges",
+   "Famous tall viewing towers",
+   "Huge public green space",
+   "Bright neon billboard lights",
+   "Very busy yellow cabs"
+  ],
+  "round2": [
+   "Steam rising from street grates",
+   "Metal fire escapes on brick walls",
+   "Numbered streets crossing in a grid",
+   "Green iron park benches everywhere",
+   "Scaffolding tunnels over crowded sidewalks"
+  ],
+  "banned": [
+   "Statue of Liberty",
+   "Central Park",
+   "Broadway"
+  ]
  }
 }
