@@ -1940,5 +1940,31 @@
    "Central Park",
    "Broadway"
   ]
+ },
+ "2026-12-14": {
+  "word": "dress",
+  "category": "Clothing & Accessories",
+  "promptVersion": "152535d5",
+  "model": "gemini-3.5-flash-lite",
+  "round1": [
+   "Can have floral prints.",
+   "Worn to a party.",
+   "Needs matching shoes.",
+   "Swishes when walking.",
+   "Has a zipper in back."
+  ],
+  "round2": [
+   "Flowing fabric.",
+   "Tied with a ribbon.",
+   "Wide hem.",
+   "Sleeveless option.",
+   "Smooth satin lining."
+  ],
+  "banned": [
+   "one piece",
+   "formal",
+   "prom",
+   "gown"
+  ]
  }
 }
