@@ -1966,5 +1966,31 @@
    "prom",
    "gown"
   ]
+ },
+ "2026-12-15": {
+  "word": "rock climbing",
+  "category": "Sports",
+  "promptVersion": "152535d5",
+  "model": "gemini-3.5-flash-lite",
+  "round1": [
+   "Points awarded for reaching tops",
+   "Uses a vertical wall",
+   "Requires rope safety gear",
+   "Slow pulling movements",
+   "Climbers face the stone"
+  ],
+  "round2": [
+   "Climbers wear special rubber shoes",
+   "Uses a chalk bag",
+   "Requires strong grip strength",
+   "Scrambling up overhangs",
+   "Outdoor cliff sites"
+  ],
+  "banned": [
+   "chalk bag",
+   "belay",
+   "carabiner",
+   "bouldering"
+  ]
  }
 }
