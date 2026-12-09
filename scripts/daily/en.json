@@ -1992,5 +1992,31 @@
    "carabiner",
    "bouldering"
   ]
+ },
+ "2026-12-16": {
+  "word": "garlic",
+  "category": "Vegetables",
+  "promptVersion": "152535d5",
+  "model": "gemini-3.5-flash-lite",
+  "round1": [
+   "Often comes in a bulb shape.",
+   "Used in pasta sauces worldwide.",
+   "Crushed with the flat of a knife.",
+   "Sold whole at the grocery store.",
+   "Grows underground in clusters."
+  ],
+  "round2": [
+   "Rubbed on warm toasted bread.",
+   "Found in Italian and Asian dishes.",
+   "Roasted until soft and spreadable.",
+   "Tiny white or purple sections.",
+   "Adds deep flavor to soups."
+  ],
+  "banned": [
+   "cloves",
+   "vampires",
+   "papery skin",
+   "breath"
+  ]
  }
 }
