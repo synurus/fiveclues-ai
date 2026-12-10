@@ -2018,5 +2018,31 @@
    "papery skin",
    "breath"
   ]
+ },
+ "2026-12-17": {
+  "word": "subway",
+  "category": "Vehicles",
+  "promptVersion": "152535d5",
+  "model": "gemini-3.5-flash-lite",
+  "round1": [
+   "Rides below city streets",
+   "Packed during morning rush",
+   "Uses a swipe card",
+   "Stops every few blocks",
+   "Runs on electric power"
+  ],
+  "round2": [
+   "enters a deep concrete tube",
+   "powered by overhead wires or rails",
+   "features sliding metal doors",
+   "follows a numbered transit line",
+   "arrives every few minutes"
+  ],
+  "banned": [
+   "underground",
+   "tunnel",
+   "station tokens",
+   "third rail"
+  ]
  }
 }
