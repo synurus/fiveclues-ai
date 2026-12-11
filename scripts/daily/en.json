@@ -2044,5 +2044,30 @@
    "station tokens",
    "third rail"
   ]
+ },
+ "2026-12-18": {
+  "word": "frog",
+  "category": "Animals",
+  "promptVersion": "152535d5",
+  "model": "gemini-3.5-flash-lite",
+  "round1": [
+   "Sits on lily pads",
+   "Starts life swimming",
+   "Sings loudly at night",
+   "Bulgy eyes on top",
+   "Long tongue snaps out"
+  ],
+  "round2": [
+   "Springy back legs",
+   "Sticky pink tongue",
+   "Sits near wet reeds",
+   "Puffed throat during call",
+   "Swims as a tadpole"
+  ],
+  "banned": [
+   "ribbit",
+   "tadpole",
+   "jump"
+  ]
  }
 }
