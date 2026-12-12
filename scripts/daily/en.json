@@ -2069,5 +2069,31 @@
    "tadpole",
    "jump"
   ]
+ },
+ "2026-12-19": {
+  "word": "plate",
+  "category": "Kitchenware",
+  "promptVersion": "152535d5",
+  "model": "gemini-3.8-flash",
+  "round1": [
+   "Broad, flat surface with raised edges.",
+   "Stacked directly on top of others.",
+   "Can chip if dropped on tile.",
+   "Usually centered right before a seat.",
+   "Holds a single serving of solids."
+  ],
+  "round2": [
+   "Shallow outer brim keeps rich sauces contained.",
+   "Makes screeching noises if metal scrapes hard.",
+   "Warmed in ovens before serving fancy courses.",
+   "Comes sized for bread, salad, or dinner.",
+   "Cleared away empty after a full meal."
+  ],
+  "banned": [
+   "flat round dish",
+   "serving dinner",
+   "porcelain dish",
+   "dinnerware"
+  ]
  }
 }
