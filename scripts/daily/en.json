@@ -2095,5 +2095,31 @@
    "porcelain dish",
    "dinnerware"
   ]
+ },
+ "2026-12-20": {
+  "word": "soldier",
+  "category": "Occupations",
+  "promptVersion": "152535d5",
+  "model": "gemini-3.5-flash-lite",
+  "round1": [
+   "Lots of running outside.",
+   "Away from home for months.",
+   "Listens to orders all day.",
+   "Keeps boots very clean.",
+   "Works in a large group."
+  ],
+  "round2": [
+   "follows strict daily schedules",
+   "eats canned meals outside",
+   "sleeps in a shared bunk",
+   "carries metal gear everywhere",
+   "stands in straight lines"
+  ],
+  "banned": [
+   "rifle",
+   "uniform",
+   "war",
+   "combat helmet"
+  ]
  }
 }
