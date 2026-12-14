@@ -2121,5 +2121,30 @@
    "war",
    "combat helmet"
   ]
+ },
+ "2026-12-21": {
+  "word": "popsicle",
+  "category": "Snacks & Desserts",
+  "promptVersion": "152535d5",
+  "model": "gemini-3.8-flash",
+  "round1": [
+   "Chilled and soothing to lick.",
+   "Leaves bright color on your tongue.",
+   "Hard and brittle straight from freezing.",
+   "Drips down fast if eaten slowly.",
+   "Comes in intense fruit-like colors."
+  ],
+  "round2": [
+   "Anchored to a smooth, flat wooden stick.",
+   "Fruit juice frozen solid inside narrow molds.",
+   "Can painfully cling to dry warm lips.",
+   "Some varieties snap cleanly into twin bars.",
+   "Handed out from neighborhood music-playing trucks."
+  ],
+  "banned": [
+   "ice pop",
+   "melts down the stick",
+   "freezer pop mold"
+  ]
  }
 }
