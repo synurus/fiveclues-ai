@@ -2146,5 +2146,31 @@
    "melts down the stick",
    "freezer pop mold"
   ]
+ },
+ "2026-12-22": {
+  "word": "lawyer",
+  "category": "Occupations",
+  "promptVersion": "152535d5",
+  "model": "gemini-3.5-flash-lite",
+  "round1": [
+   "Bill hours in tight increments.",
+   "Reviews thick document stacks.",
+   "Deals with difficult clients.",
+   "Faces strict filing deadlines.",
+   "Wears formal business attire."
+  ],
+  "round2": [
+   "Speaks in very measured sentences.",
+   "Carries heavy leather portfolios.",
+   "Adjusts neckties before speaking.",
+   "Takes notes on yellow legal pads.",
+   "Walks briskly down marble halls."
+  ],
+  "banned": [
+   "courtroom",
+   "judge",
+   "suit",
+   "law"
+  ]
  }
 }
