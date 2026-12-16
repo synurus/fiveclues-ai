@@ -2172,5 +2172,31 @@
    "suit",
    "law"
   ]
+ },
+ "2026-12-23": {
+  "word": "ferry",
+  "category": "Vehicles",
+  "promptVersion": "152535d5",
+  "model": "gemini-3.5-flash-lite",
+  "round1": [
+   "Moves back and forth all day.",
+   "Ties up at a concrete dock.",
+   "Takes you across a gap.",
+   "Has room for many foot passengers.",
+   "Runs on a very strict timetable."
+  ],
+  "round2": [
+   "painted with bright white railings",
+   "rows of plastic outdoor seats",
+   "wide open back for loading",
+   "rubber tires hung along sides",
+   "heavy chains lock the gates"
+  ],
+  "banned": [
+   "cars",
+   "river",
+   "commuter",
+   "ramp"
+  ]
  }
 }
