@@ -2198,5 +2198,31 @@
    "commuter",
    "ramp"
   ]
+ },
+ "2026-12-24": {
+  "word": "tambourine",
+  "category": "Musical Instruments",
+  "promptVersion": "152535d5",
+  "model": "gemini-3.5-flash-lite",
+  "round1": [
+   "Hit with your palm.",
+   "Round wooden rim.",
+   "Small metal discs attached.",
+   "Common at outdoor parties.",
+   "Lightweight and portable."
+  ],
+  "round2": [
+   "Small metal jingles mounted loosely.",
+   "Slapped against your other hand.",
+   "Circular wooden shell.",
+   "Thumb rubs the head sometimes.",
+   "Plastic skin stretched tightly."
+  ],
+  "banned": [
+   "jingles",
+   "shaking",
+   "head",
+   "handheld"
+  ]
  }
 }
