@@ -2224,5 +2224,30 @@
    "head",
    "handheld"
   ]
+ },
+ "2026-12-25": {
+  "word": "lion",
+  "category": "Animals",
+  "promptVersion": "152535d5",
+  "model": "gemini-3.1-flash-lite",
+  "round1": [
+   "Spends most of the day lounging.",
+   "Lives in a very hot climate.",
+   "Often hunts during the cooler evening.",
+   "Has very powerful legs for running.",
+   "Often seen resting in tall grass."
+  ],
+  "round2": [
+   "Males have a thick, heavy neck coat.",
+   "Often found living in large social groups.",
+   "Vocalizations carry across wide open plains.",
+   "Powerful build designed for short, fast rushes.",
+   "Commonly depicted in ancient stone carvings."
+  ],
+  "banned": [
+   "mane",
+   "king of the jungle",
+   "roar"
+  ]
  }
 }
