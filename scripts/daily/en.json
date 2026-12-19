@@ -2249,5 +2249,30 @@
    "king of the jungle",
    "roar"
   ]
+ },
+ "2026-12-26": {
+  "word": "toothbrush",
+  "category": "Household Items",
+  "promptVersion": "152535d5",
+  "model": "gemini-3.5-flash-lite",
+  "round1": [
+   "Used every single morning.",
+   "Rinse well after use.",
+   "Stands in a cup.",
+   "Comes in bright colors.",
+   "Replaced every few months."
+  ],
+  "round2": [
+   "Has a rubber grip handle.",
+   "Travels in a plastic case.",
+   "Stiff plastic rows inside.",
+   "Sold in packs of four.",
+   "Fits nicely into mugs."
+  ],
+  "banned": [
+   "bristles",
+   "toothpaste",
+   "bathroom"
+  ]
  }
 }
