@@ -2274,5 +2274,31 @@
    "toothpaste",
    "bathroom"
   ]
+ },
+ "2026-12-27": {
+  "word": "printer",
+  "category": "Appliances & Electronics",
+  "promptVersion": "152535d5",
+  "model": "gemini-3.5-flash-lite",
+  "round1": [
+   "Needs a fresh tray sometimes",
+   "Connected to the Wi-Fi",
+   "Sits quietly until called upon",
+   "Has a small status screen",
+   "Often bought with extra cartridges"
+  ],
+  "round2": [
+   "Sits heavy on a wooden desk.",
+   "Folds out when feeding pages through.",
+   "Whirs loudly before a big job.",
+   "Takes up corner space near keyboards.",
+   "Has a hinged cover on top."
+  ],
+  "banned": [
+   "ink cartridge",
+   "paper jam",
+   "scanner",
+   "printhead"
+  ]
  }
 }
