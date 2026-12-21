@@ -2300,5 +2300,31 @@
    "scanner",
    "printhead"
   ]
+ },
+ "2026-12-28": {
+  "word": "campsite",
+  "category": "Places",
+  "promptVersion": "152535d5",
+  "model": "gemini-3.5-flash-lite",
+  "round1": [
+   "Dirt ground beneath your feet.",
+   "People cook meals over open flames.",
+   "Vehicles parked right on the grass.",
+   "Flashlights needed after the sun sets.",
+   "Water spigots shared by nearby visitors."
+  ],
+  "round2": [
+   "Coolers sit on the ground.",
+   "Metal fire rings hold ash.",
+   "Tall poles hold lantern lights.",
+   "Trash cans stand nearby.",
+   "Gravel covers the parking space."
+  ],
+  "banned": [
+   "campfire",
+   "tent",
+   "sleeping bag",
+   "marshmallows"
+  ]
  }
 }
