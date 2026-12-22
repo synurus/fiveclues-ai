@@ -2326,5 +2326,31 @@
    "sleeping bag",
    "marshmallows"
   ]
+ },
+ "2026-12-29": {
+  "word": "post office",
+  "category": "Places",
+  "promptVersion": "152535d5",
+  "model": "gemini-3.5-flash-lite",
+  "round1": [
+   "Licking small sticky squares.",
+   "Placing items on scales.",
+   "Filling out paper forms.",
+   "Standing behind a counter.",
+   "Stacking cardboard boxes."
+  ],
+  "round2": [
+   "Rolled twine on spools.",
+   "Metal mailboxes lined up.",
+   "Clear tape rolls sitting.",
+   "Printed postal rates posted.",
+   "Rubber stamps leaving ink."
+  ],
+  "banned": [
+   "mail",
+   "stamp",
+   "letter",
+   "package"
+  ]
  }
 }
