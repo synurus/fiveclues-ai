@@ -2352,5 +2352,30 @@
    "letter",
    "package"
   ]
+ },
+ "2026-12-30": {
+  "word": "bat",
+  "category": "Animals",
+  "promptVersion": "152535d5",
+  "model": "gemini-3.5-flash-lite",
+  "round1": [
+   "hangs upside down",
+   "active when sun sets",
+   "soft furry body",
+   "lives in large groups",
+   "thin webbed skin"
+  ],
+  "round2": [
+   "elongated finger bones",
+   "large leather ears",
+   "tiny weak feet",
+   "dark brown coat",
+   "short stubby snout"
+  ],
+  "banned": [
+   "echolocation",
+   "vampire",
+   "wings"
+  ]
  }
 }
