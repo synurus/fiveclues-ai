@@ -2377,5 +2377,30 @@
    "vampire",
    "wings"
   ]
+ },
+ "2026-12-31": {
+  "word": "potato",
+  "category": "Vegetables",
+  "promptVersion": "152535d5",
+  "model": "gemini-3.5-flash-lite",
+  "round1": [
+   "grows underground",
+   "earthy brown skin",
+   "baked in foil",
+   "starchy white inside",
+   "comes in sacks"
+  ],
+  "round2": [
+   "heavy dusty oval lumps",
+   "soft center when baked",
+   "mashed for holiday meals",
+   "cut into thick wedges",
+   "grows beneath dirt mounds"
+  ],
+  "banned": [
+   "mashed side dish",
+   "french fry source",
+   "eyes that sprout"
+  ]
  }
 }
