@@ -2402,5 +2402,31 @@
    "french fry source",
    "eyes that sprout"
   ]
+ },
+ "2027-01-01": {
+  "word": "T-shirt",
+  "category": "Clothing & Accessories",
+  "promptVersion": "152535d5",
+  "model": "gemini-3.5-flash-lite",
+  "round1": [
+   "Pulled over head",
+   "Has a neck opening",
+   "Printed on front",
+   "Worn all summer",
+   "Shrinks in dryer"
+  ],
+  "round2": [
+   "Stained with mustard.",
+   "Rolled up for sleep.",
+   "Soaked through at the gym.",
+   "Creased from the drawer.",
+   "Outgrown by teenagers."
+  ],
+  "banned": [
+   "cotton",
+   "short sleeves",
+   "chest",
+   "shirt"
+  ]
  }
 }
