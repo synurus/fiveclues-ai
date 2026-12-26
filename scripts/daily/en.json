@@ -2428,5 +2428,31 @@
    "chest",
    "shirt"
   ]
+ },
+ "2027-01-02": {
+  "word": "iceberg",
+  "category": "Nature & Weather",
+  "promptVersion": "152535d5",
+  "model": "gemini-3.5-flash-lite",
+  "round1": [
+   "mostly underwater",
+   "drifts with currents",
+   "shines in sunlight",
+   "white and blue",
+   "slowly melts"
+  ],
+  "round2": [
+   "glides along the water",
+   "biggest part stays hidden",
+   "glistens in clear weather",
+   "shrinks in warm water",
+   "piece breaks off eventually"
+  ],
+  "banned": [
+   "titanic",
+   "ocean",
+   "glacier",
+   "floating ice"
+  ]
  }
 }
