@@ -2454,5 +2454,29 @@
    "glacier",
    "floating ice"
   ]
+ },
+ "2027-01-03": {
+  "word": "peacock",
+  "category": "Birds",
+  "promptVersion": "152535d5",
+  "model": "gemini-3.5-flash-lite",
+  "round1": [
+   "Males display a massive train",
+   "Often strolls around manicured gardens",
+   "Lets out a loud, piercing call",
+   "Spends most waking hours foraging",
+   "Roosts high up at night"
+  ],
+  "round2": [
+   "Sports a fancy head crest",
+   "Spends nights resting in trees",
+   "Scratches dirt for tasty seeds",
+   "Prefers walking over flying high",
+   "Gathers in small harem groups"
+  ],
+  "banned": [
+   "tail feathers",
+   "blue green"
+  ]
  }
 }
