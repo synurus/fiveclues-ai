@@ -2478,5 +2478,31 @@
    "tail feathers",
    "blue green"
   ]
+ },
+ "2027-01-04": {
+  "word": "mango",
+  "category": "Fruits",
+  "promptVersion": "152535d5",
+  "model": "gemini-3.5-flash-lite",
+  "round1": [
+   "Sweet orange flesh",
+   "Juicy and messy to eat",
+   "Sweet tropical flavor",
+   "Smooth curved shape",
+   "Softens up as it ripens"
+  ],
+  "round2": [
+   "oval hanging shape",
+   "smooth skin surface",
+   "warm climate grower",
+   "golden meat inside",
+   "clinging pit"
+  ],
+  "banned": [
+   "large pit",
+   "creamy texture",
+   "orange flesh",
+   "smooth skin"
+  ]
  }
 }
