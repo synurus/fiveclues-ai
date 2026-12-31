@@ -2556,5 +2556,31 @@
    "toaster",
    "jam"
   ]
+ },
+ "2027-01-07": {
+  "word": "plum",
+  "category": "Fruits",
+  "promptVersion": "152535d5",
+  "model": "gemini-3.5-flash-lite",
+  "round1": [
+   "Covered in a thin dusty bloom.",
+   "Soft and dripping when ripe.",
+   "Grows on slender orchard branches.",
+   "Features a distinct center crease line.",
+   "Bounced into summer dessert recipes."
+  ],
+  "round2": [
+   "Fits easily inside a lunch box.",
+   "Gives slightly under gentle thumb pressure.",
+   "Tastes both tart and sugary sweet.",
+   "Glistens under kitchen light.",
+   "Slipped into brown paper bags to soften."
+  ],
+  "banned": [
+   "prune",
+   "purple skin",
+   "stone fruit",
+   "sweet jam"
+  ]
  }
 }
