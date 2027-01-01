@@ -2582,5 +2582,31 @@
    "stone fruit",
    "sweet jam"
   ]
+ },
+ "2027-01-08": {
+  "word": "pen",
+  "category": "School & Office Supplies",
+  "promptVersion": "152535d5",
+  "model": "gemini-3.5-flash-lite",
+  "round1": [
+   "Leaves dark marks on paper.",
+   "Held in your hand.",
+   "Rolls off the table.",
+   "Found in backpacks.",
+   "Used for signing forms."
+  ],
+  "round2": [
+   "Contains a tiny rolling ball.",
+   "Leaves stains on clothes.",
+   "Comes with a pocket clip.",
+   "Press the top to write.",
+   "Sits in counter cups."
+  ],
+  "banned": [
+   "ink",
+   "cap",
+   "refill",
+   "nib"
+  ]
  }
 }
