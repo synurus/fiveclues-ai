@@ -2608,5 +2608,31 @@
    "refill",
    "nib"
   ]
+ },
+ "2027-01-09": {
+  "word": "turtle",
+  "category": "Animals",
+  "promptVersion": "152535d5",
+  "model": "gemini-3.8-flash/gemini-3.5-flash-lite",
+  "round1": [
+   "Moves famously slowly on land.",
+   "Starts life digging out of buried eggs.",
+   "Known to live for many decades.",
+   "Equally comfortable swimming or sunning on logs.",
+   "A tough exterior keeps it safe."
+  ],
+  "round2": [
+   "Tucks its head completely out of sight.",
+   "Has a beak instead of teeth.",
+   "Webbed feet help it swim.",
+   "Spends hours resting on muddy banks.",
+   "Lays round white eggs in sand."
+  ],
+  "banned": [
+   "shell",
+   "pulls head inside",
+   "snapping",
+   "ninja"
+  ]
  }
 }
